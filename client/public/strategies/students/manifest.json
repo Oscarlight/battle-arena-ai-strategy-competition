@@ -1,0 +1,14 @@
+[
+  { "id": "max", "name": "Max", "file": "max.js", "style": "Balanced fighter" },
+  { "id": "albert", "name": "Albert", "file": "albert.js", "style": "Aggressive rushdown" },
+  { "id": "bob", "name": "Bob", "file": "bob.js", "style": "Ferocious zoner" },
+  { "id": "shadowstep", "name": "ShadowStep", "file": "shadowstep.js", "style": "Adaptive predator" },
+  { "id": "exploding_runner", "name": "Exploding Runner", "file": "exploding_runner.js", "style": "Adaptive aggressive" },
+  { "id": "syfix", "name": "Syfix", "file": "syfix.js", "style": "Balanced aggressive" },
+  { "id": "ranger", "name": "Ranger", "file": "ranger.js", "style": "Defensive counter" },
+  { "id": "giant", "name": "Giant", "file": "giant.js", "style": "Hit and run" },
+  { "id": "bob_v2", "name": "Bob 2.0", "file": "bob_v2.js", "style": "Balanced adaptive" },
+  { "id": "jayden", "name": "Jayden", "file": "jayden.js", "style": "Balanced adaptive" },
+  { "id": "80_year_old_grandpa", "name": "80 Year Old Grandpa", "file": "80_year_old_grandpa.js", "style": "Zoner feint brawler" },
+  { "id": "minikai", "name": "Minikai", "file": "minikai.js", "style": "Tricky opportunist" }
+]

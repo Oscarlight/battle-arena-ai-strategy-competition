@@ -1,0 +1,13 @@
+[
+  {"id": "rushdown_rex", "name": "Rushdown Rex", "file": "rushdown_rex.js", "style": "Aggressive pressure"},
+  {"id": "zone_master", "name": "Zone Master", "file": "zone_master.js", "style": "Keep-away zoner"},
+  {"id": "iron_grip", "name": "Iron Grip", "file": "iron_grip.js", "style": "Patient grappler"},
+  {"id": "footsie_king", "name": "Footsie King", "file": "footsie_king.js", "style": "Spacing master"},
+  {"id": "chaos_agent", "name": "Chaos Agent", "file": "chaos_agent.js", "style": "Unpredictable mixups"},
+  {"id": "turtle_tank", "name": "Turtle Tank", "file": "turtle_tank.js", "style": "Ultra-defensive"},
+  {"id": "shadow_strike", "name": "Shadow Strike", "file": "shadow_strike.js", "style": "Hit-and-run burst"},
+  {"id": "street_brawler", "name": "Street Brawler", "file": "street_brawler.js", "style": "Aggressive all-rounder"},
+  {"id": "corner_trapper", "name": "Corner Trapper", "file": "corner_trapper.js", "style": "Wall pressure"},
+  {"id": "momentum_master", "name": "Momentum Master", "file": "momentum_master.js", "style": "Snowball fighter"},
+  {"id": "sniper_bot", "name": "Sniper Bot", "file": "sniper_bot.js", "style": "Maximum range"}
+]
